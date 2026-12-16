@@ -7716,6 +7716,21 @@
   ],
   "effective_permissions": [
     {
+      "codename": "manage_asset"
+    },
+    {
+      "codename": "change_submissions"
+    },
+    {
+      "codename": "change_asset"
+    },
+    {
+      "codename": "view_submissions"
+    },
+    {
+      "codename": "delete_asset"
+    },
+    {
       "codename": "delete_submissions"
     },
     {
@@ -7723,21 +7738,6 @@
     },
     {
       "codename": "view_asset"
-    },
-    {
-      "codename": "delete_asset"
-    },
-    {
-      "codename": "view_submissions"
-    },
-    {
-      "codename": "change_asset"
-    },
-    {
-      "codename": "manage_asset"
-    },
-    {
-      "codename": "change_submissions"
     },
     {
       "codename": "validate_submissions"
