@@ -7722,12 +7722,6 @@
       "codename": "change_submissions"
     },
     {
-      "codename": "view_submissions"
-    },
-    {
-      "codename": "change_asset"
-    },
-    {
       "codename": "delete_asset"
     },
     {
@@ -7738,6 +7732,12 @@
     },
     {
       "codename": "view_asset"
+    },
+    {
+      "codename": "change_asset"
+    },
+    {
+      "codename": "view_submissions"
     },
     {
       "codename": "manage_asset"
